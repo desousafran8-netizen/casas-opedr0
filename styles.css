@@ -1,0 +1,56 @@
+:root{
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --accent:#d8781e;
+  --muted:#666;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Arial,sans-serif;
+  background:var(--bg);
+  color:#111;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 20px;
+  background:linear-gradient(90deg,#f0150d, #e6230a);
+  color:rgb(15, 4, 20);
+}
+.brand h1{margin:0;font-size:18px}
+.brand .small{font-size:12px;opacity:.9}
+#clock{font-size:12px;margin-top:6px}
+nav button{
+  margin-left:8px;
+  background:var(--accent);border:none;color:rgb(41, 233, 16);padding:8px 12px;border-radius:6px;cursor:pointer;
+}
+nav button.active{background:rgba(255,255,255,0.15)}
+main{padding:18px}
+.content-section{display:none}
+.content-section.active{display:block}
+.panel{
+  background:var(--card);
+  padding:18px;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,0.06)
+}
+.sale-panel .sale-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.sale-controls{display:flex;gap:8px;margin-bottom:12px}
+.sale-controls input{flex:1;padding:8px;border:1px solid #ddd;border-radius:6px}
+.sale-controls button{padding:8px 12px;border-radius:6px;border:none;background:var(--accent);color:white;cursor:pointer}
+.cart-table, .sales-table, .stock-table{width:100%;border-collapse:collapse;margin:12px 0}
+.cart-table th, .cart-table td, .sales-table th, .sales-table td, .stock-table th, .stock-table td{
+  border-bottom:1px solid #eee;padding:8px;text-align:left;font-size:14px
+}
+.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}
+.totals input{width:100%;padding:6px;border:1px solid #ddd;border-radius:6px}
+.sale-actions{margin-top:12px;display:flex;gap:8px}
+.sale-actions button{padding:8px 12px;border-radius:6px;border:none;background:var(--accent);color:white;cursor:pointer}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.form-grid label{display:flex;flex-direction:column;font-size:14px}
+.form-actions{margin-top:12px}
+.form-actions button{padding:8px 12px;margin-right:6px;border-radius:6px;border:none;background:var(--accent);color:white;cursor:pointer}
+footer{padding:12px;text-align:center;color:var(--muted);font-size:13px}
+.printable{font-family:monospace}
+.alert{background:#fff3cd;border-left:4px solid #ffecb5;padding:8px;margin-bottom:8px;border-radius:6px}
+.small-btn{padding:4px 8px;border-radius:6px;border:1px solid #ccc;background:#fafafa;cursor:pointer}
